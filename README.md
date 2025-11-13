@@ -1,7 +1,6 @@
 # Freelance MarketPlace
 
-Live Site URL: _Pending deployment — update with your Netlify/Firebase/Surge URL once published_
-
+Live Site URL:
 ## ✨ Features
 - **End-to-end freelance workflow** covering job creation, browsing, acceptance, and completion status.
 - **Firebase Authentication** with persistent sessions, Google sign-in, and private routing for protected pages.
@@ -89,28 +88,8 @@ npm run dev
 - `npm run start` – start Express server
 - `npm run lint` – lint server source
 
-## 🧭 API Overview
 
-| Method | Endpoint                     | Description                               | Auth |
-| ------ | ---------------------------- | ----------------------------------------- | ---- |
-| GET    | `/api/jobs`                  | List jobs (filters: category, userEmail)  | ❌   |
-| GET    | `/api/jobs/latest`           | Latest 6 jobs                             | ❌   |
-| GET    | `/api/jobs/mine`             | Jobs posted by authenticated user         | ✅   |
-| GET    | `/api/jobs/:jobId`           | Single job detail                         | ✅   |
-| POST   | `/api/jobs`                  | Create job                                | ✅   |
-| PUT    | `/api/jobs/:jobId`           | Update job (owner-only)                   | ✅   |
-| DELETE | `/api/jobs/:jobId`           | Delete job (owner-only)                   | ✅   |
-| POST   | `/api/jobs/:jobId/accept`    | Accept job (non-owner)                    | ✅   |
-| GET    | `/api/accepted-tasks`        | Accepted tasks for authenticated user     | ✅   |
-| DELETE | `/api/accepted-tasks/:taskId`| Mark done/cancel accepted task            | ✅   |
 
-## 🧪 Manual QA Checklist
-- [ ] Register, log in, and refresh a private route (session persists)
-- [ ] Add, update, and delete jobs from the dashboards
-- [ ] Accept someone else’s job (should appear in accepted tasks)
-- [ ] Prevent accepting own job (toast error)
-- [ ] Switch between light/dark themes and inspect responsive layouts
-- [ ] Verify 404 page for unknown routes
 
 ## 📤 Deployment Notes
 - Deploy the **client** to Netlify, Surge, or Firebase Hosting. Update `VITE_API_BASE_URL` for production.
@@ -120,6 +99,6 @@ npm run dev
 
 ---
 
-Crafted for the Programming Hero Assignment 10 milestone — demonstrating a full-stack freelance marketplace with modern tooling, secure auth, and polished UX. Happy building!
+
 
 
