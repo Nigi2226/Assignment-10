@@ -1,8 +1,8 @@
-export default function notFoundHandler(req, res) {
+
+export default (req, res, next) => {
   res.status(404).json({
     success: false,
-    message: `Route not found: ${req.originalUrl}`,
+    message: `Route ${req.originalUrl} not found`,
   });
-}
-
+};
 
